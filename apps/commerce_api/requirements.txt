@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlalchemy==2.0.45
+pymysql
+alembic
+pydantic-settings
+python-dotenv
+pydantic
